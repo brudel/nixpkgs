@@ -15,14 +15,14 @@ let
 in
 pythonPackages.buildPythonApplication (finalAttrs: {
   pname = "hindsight-api-slim";
-  version = "1.3.0";
+  version = "1.3.2";
   pyproject = true;
 
   src = fetchFromGitHub {
     owner = "vectorize-io";
     repo = "hindsight";
     tag = "v${finalAttrs.version}";
-    hash = "sha256-a02cE7GOXHuu57XBRFl9Oq5KIW0+/9dm8wo9EmY3pVw=";
+    hash = "sha256-fDQmP7f7MBYgIRxwC6+5JR1ZAh+RQzCdBmoi9S1o9es=";
   };
 
   sourceRoot = "${finalAttrs.src.name}/hindsight-api-slim";
@@ -93,6 +93,7 @@ pythonPackages.buildPythonApplication (finalAttrs: {
       regex
       rich
       sqlalchemy
+      text2date
       toktok-rs
       typer
       urllib3
